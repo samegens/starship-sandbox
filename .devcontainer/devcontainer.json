@@ -1,0 +1,17 @@
+{
+	"name": "Starship Sandbox",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"mounts": [
+		"source=${localWorkspaceFolder}/starship.toml,target=/root/.config/starship.toml,type=bind"
+	],
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"terminal.integrated.defaultProfile.linux": "bash"
+			}
+		}
+	},
+	"postCreateCommand": "mkdir -p /root/.config"
+}
