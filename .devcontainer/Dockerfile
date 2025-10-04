@@ -15,7 +15,8 @@ RUN apt-get update && apt-get install -y \
 RUN curl -sS https://starship.rs/install.sh | sh -s -- -y
 
 # Set up bash to use starship
-RUN echo 'eval "$(starship init bash)"' >> /root/.bashrc
+RUN echo 'eval "$(starship init bash)"' >> /root/.bashrc && \
+    echo 'eval "$(starship init bash)"' >> /home/ubuntu/.bashrc
 
 # Create workspace directory
 WORKDIR /workspace
