@@ -3,15 +3,14 @@
 	"build": {
 		"dockerfile": "Dockerfile"
 	},
-	"mounts": [
-		"source=${localWorkspaceFolder}/starship.toml,target=/root/.config/starship.toml,type=bind"
-	],
+	"containerEnv": {
+		"STARSHIP_CONFIG": "/workspaces/starship-sandbox/starship.toml"
+	},
 	"customizations": {
 		"vscode": {
 			"settings": {
 				"terminal.integrated.defaultProfile.linux": "bash"
 			}
 		}
-	},
-	"postCreateCommand": "mkdir -p /root/.config"
+	}
 }
