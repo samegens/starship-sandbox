@@ -28,6 +28,11 @@ format = 'on [$hostname](bold yellow) '
 
 # Directory settings
 [directory]
-truncation_length = 3
-truncate_to_repo = true
+truncation_length = 0
+truncate_to_repo = false
 format = 'in [$path]($style)[$read_only]($read_only_style) '
+
+# Show current time
+[time]
+disabled = false
+format = '[$time]($style) '
